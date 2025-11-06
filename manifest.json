@@ -1,0 +1,57 @@
+{
+  "pageCount": 12,
+  "pages": [
+    {
+      "src": "./images/page-1-b4f47fc3.png"
+    },
+    {
+      "src": "./images/page-2-2f055264.png"
+    },
+    {
+      "src": "./images/page-3-ce8a2844.png"
+    },
+    {
+      "src": "./images/page-4-522168b6.png"
+    },
+    {
+      "src": "./images/page-5-efea8bbe.png"
+    },
+    {
+      "src": "./images/page-6-cb2baf2e.png"
+    },
+    {
+      "src": "./images/page-7-f82b84d7.png"
+    },
+    {
+      "src": "./images/page-8-fcd8ba68.png"
+    },
+    {
+      "src": "./images/page-9-2843b774.png"
+    },
+    {
+      "src": "./images/page-10-58f619d7.png"
+    },
+    {
+      "src": "./images/page-11-953bde82.png"
+    },
+    {
+      "src": "./images/page-12-4b79f99a.png"
+    }
+  ],
+  "generatedAt": "2025-11-05T15:19:36.528Z",
+  "source": "Tema 1 - Unidad 3.pdf",
+  "integrity": {
+    "images/page-1-b4f47fc3.png": "b4f47fc3",
+    "images/page-2-2f055264.png": "2f055264",
+    "images/page-3-ce8a2844.png": "ce8a2844",
+    "images/page-4-522168b6.png": "522168b6",
+    "images/page-5-efea8bbe.png": "efea8bbe",
+    "images/page-6-cb2baf2e.png": "cb2baf2e",
+    "images/page-7-f82b84d7.png": "f82b84d7",
+    "images/page-8-fcd8ba68.png": "fcd8ba68",
+    "images/page-9-2843b774.png": "2843b774",
+    "images/page-10-58f619d7.png": "58f619d7",
+    "images/page-11-953bde82.png": "953bde82",
+    "images/page-12-4b79f99a.png": "4b79f99a"
+  }
+}
